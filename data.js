@@ -17864,6 +17864,22 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01M8GG0S756DJNE8X865Q8G5XP",
+    "venueId": "v22",
+    "name": "Sレアトナメ",
+    "date": "2026-11-29",
+    "start": "01:30",
+    "buyin": 25000,
+    "addon": 25000,
+    "stack": 40000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M899ATCNXA7X68SPH341KKSX",
     "venueId": "v22",
     "name": "FreeRoll",
@@ -36061,7 +36077,7 @@ const TOURNAMENTS = [
   {
     "id": "wl-01M6T46RXH47WXVVDWN3Y9JG77",
     "venueId": "v3",
-    "name": "m Monster Stack ✨NEW✨",
+    "name": "m Monster Stack",
     "date": "2026-12-05",
     "start": "13:10",
     "buyin": 4000,
@@ -36111,9 +36127,9 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
-    "id": "wl-01M639Q77MVB9ASA471EJ4MVGM",
+    "id": "wl-01M8GF52456CC6WB3PWDCYDW1E",
     "venueId": "v3",
-    "name": "m FELIX",
+    "name": "m FELIX NEW✨",
     "date": "2026-12-06",
     "start": "13:10",
     "buyin": 4500,
@@ -36299,7 +36315,7 @@ const TOURNAMENTS = [
   {
     "id": "wl-01M7VXQ8AX2W87XXMWSCA6AJ8R",
     "venueId": "v3",
-    "name": "m STEAL NEW✨",
+    "name": "m STEAL",
     "date": "2026-12-11",
     "start": "17:10",
     "buyin": 4000,
@@ -36435,6 +36451,40 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01M8G9JH17EP3JQQEASTKNW3SB",
+    "venueId": "v3",
+    "name": "⚔️m Progressive Bounty⚔️",
+    "date": "2026-12-14",
+    "start": "18:00",
+    "buyin": 3500,
+    "addon": 1500,
+    "stack": 35000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M8G9KAR7KZK6779Q5EYWQ19M",
+    "venueId": "v3",
+    "name": "m Super Hold'em Turbo",
+    "date": "2026-12-14",
+    "start": "21:00",
+    "buyin": 2500,
+    "addon": 1000,
+    "stack": 25000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M61FQMVQPPKXHR2HA6EYE9F6",
     "venueId": "v3",
     "name": "m LIVE LEAGUE season1",
@@ -36447,6 +36497,24 @@ const TOURNAMENTS = [
     "reentry": true,
     "prize": null,
     "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M8G9PR4XCYAF096712RVSGX8",
+    "venueId": "v3",
+    "name": "⚔ VS m Turbo ⚔",
+    "date": "2026-12-15",
+    "start": "21:00",
+    "buyin": 2500,
+    "addon": 1000,
+    "stack": 40000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
     "source": "auto",
     "verified": false
   },
@@ -36467,6 +36535,24 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01M8G9NHTAG1M4SB9AE5N9V9AS",
+    "venueId": "v3",
+    "name": "m Bounty Turbo",
+    "date": "2026-12-16",
+    "start": "21:00",
+    "buyin": 2500,
+    "addon": 1000,
+    "stack": 25000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M61FRBFAVNF8B9QEXGAKX7A6",
     "venueId": "v3",
     "name": "m LIVE LEAGUE season1",
@@ -36479,6 +36565,78 @@ const TOURNAMENTS = [
     "reentry": true,
     "prize": null,
     "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M8G9MXCV5K0EHE9Q1E8FPXT1",
+    "venueId": "v3",
+    "name": "ｍ Hyper Deep Turbo",
+    "date": "2026-12-17",
+    "start": "21:00",
+    "buyin": 2500,
+    "addon": null,
+    "stack": 100000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M8G9Q83AB2JWJYVQMT1WA19T",
+    "venueId": "v3",
+    "name": "⚔ VS m Turbo ⚔",
+    "date": "2026-12-18",
+    "start": "21:00",
+    "buyin": 2500,
+    "addon": 1000,
+    "stack": 40000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M8G9R28K8RHZ57JQNXBZJ15A",
+    "venueId": "v3",
+    "name": "m Monster Stack ✨NEW✨",
+    "date": "2026-12-19",
+    "start": "13:10",
+    "buyin": 4000,
+    "addon": null,
+    "stack": 60000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M8GA084NKFJG4ANAA51EX7S6",
+    "venueId": "v3",
+    "name": "m LIVE LEAGUE ~WEEKEND~",
+    "date": "2026-12-20",
+    "start": "13:10",
+    "buyin": 4000,
+    "addon": null,
+    "stack": 60000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
     "source": "auto",
     "verified": false
   },
@@ -36511,6 +36669,78 @@ const TOURNAMENTS = [
     "reentry": true,
     "prize": null,
     "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M8G9R292VT4AJNC86FF2YWDQ",
+    "venueId": "v3",
+    "name": "m Monster Stack ✨NEW✨",
+    "date": "2026-12-26",
+    "start": "13:10",
+    "buyin": 4000,
+    "addon": null,
+    "stack": 60000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M8G9R292J4FHET9D0DHBS6DH",
+    "venueId": "v3",
+    "name": "m Monster Stack ✨NEW✨",
+    "date": "2027-01-02",
+    "start": "13:10",
+    "buyin": 4000,
+    "addon": null,
+    "stack": 60000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M8G9R292H6FKMJQ13NV8B162",
+    "venueId": "v3",
+    "name": "m Monster Stack ✨NEW✨",
+    "date": "2027-01-09",
+    "start": "13:10",
+    "buyin": 4000,
+    "addon": null,
+    "stack": 60000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M8G9R293KEFHD3SKGQYF30NF",
+    "venueId": "v3",
+    "name": "m Monster Stack ✨NEW✨",
+    "date": "2027-01-16",
+    "start": "13:10",
+    "buyin": 4000,
+    "addon": null,
+    "stack": 60000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
     "source": "auto",
     "verified": false
   },
