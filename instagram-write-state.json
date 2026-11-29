@@ -2,60 +2,6 @@
   "version": 1,
   "writtenBy": "tools/monitor-instagram-apify.js",
   "entries": {
-    "ig-v18-2026-11-28-nostart-post": {
-      "id": "ig-v18-2026-11-28-nostart-post",
-      "venueId": "v18",
-      "name": "月末大還元祭",
-      "date": "2026-11-28",
-      "start": "",
-      "buyin": null,
-      "addon": null,
-      "stack": null,
-      "guarantee": null,
-      "reentry": false,
-      "prize": null,
-      "tags": [
-        "特別開催"
-      ],
-      "source": "semi",
-      "verified": false
-    },
-    "ig-v20-2026-11-28-nostart-deep-stack": {
-      "id": "ig-v20-2026-11-28-nostart-deep-stack",
-      "venueId": "v20",
-      "name": "DEEP STACK",
-      "date": "2026-11-28",
-      "start": "",
-      "buyin": null,
-      "addon": null,
-      "stack": null,
-      "guarantee": null,
-      "reentry": false,
-      "prize": null,
-      "tags": [
-        "ディープ"
-      ],
-      "source": "semi",
-      "verified": false
-    },
-    "ig-v35-2026-11-28-1815-tournament": {
-      "id": "ig-v35-2026-11-28-1815-tournament",
-      "venueId": "v35",
-      "name": "初心者無料TOURNAMENT",
-      "date": "2026-11-28",
-      "start": "18:15",
-      "buyin": null,
-      "addon": null,
-      "stack": null,
-      "guarantee": null,
-      "reentry": "late",
-      "prize": null,
-      "tags": [
-        "フリーロール"
-      ],
-      "source": "semi",
-      "verified": false
-    },
     "ig-v35-2026-11-29-1800-gan-cup-heads-up": {
       "id": "ig-v35-2026-11-29-1800-gan-cup-heads-up",
       "venueId": "v35",
