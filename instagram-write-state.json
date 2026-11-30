@@ -2,38 +2,6 @@
   "version": 1,
   "writtenBy": "tools/monitor-instagram-apify.js",
   "entries": {
-    "ig-v35-2026-11-29-1800-gan-cup-heads-up": {
-      "id": "ig-v35-2026-11-29-1800-gan-cup-heads-up",
-      "venueId": "v35",
-      "name": "GAN CUP Heads UP",
-      "date": "2026-11-29",
-      "start": "18:00",
-      "buyin": null,
-      "addon": null,
-      "stack": null,
-      "guarantee": null,
-      "reentry": "late",
-      "prize": null,
-      "tags": [],
-      "source": "semi",
-      "verified": false
-    },
-    "ig-v35-2026-11-29-1800-post": {
-      "id": "ig-v35-2026-11-29-1800-post",
-      "venueId": "v35",
-      "name": "秋季大会",
-      "date": "2026-11-29",
-      "start": "18:00",
-      "buyin": null,
-      "addon": null,
-      "stack": null,
-      "guarantee": null,
-      "reentry": "late",
-      "prize": null,
-      "tags": [],
-      "source": "semi",
-      "verified": false
-    },
     "ig-v35-2026-11-30-1915-free-roll": {
       "id": "ig-v35-2026-11-30-1915-free-roll",
       "venueId": "v35",
@@ -48,25 +16,6 @@
       "prize": null,
       "tags": [
         "フリーロール"
-      ],
-      "source": "semi",
-      "verified": false
-    },
-    "ig-v40-2026-11-29-nostart-fst-satellite": {
-      "id": "ig-v40-2026-11-29-nostart-fst-satellite",
-      "venueId": "v40",
-      "name": "FST北九州SATELLITE",
-      "date": "2026-11-29",
-      "start": "",
-      "buyin": null,
-      "addon": null,
-      "stack": null,
-      "guarantee": null,
-      "reentry": false,
-      "prize": null,
-      "tags": [
-        "サテライト",
-        "FST"
       ],
       "source": "semi",
       "verified": false
