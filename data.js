@@ -38211,6 +38211,22 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01M8X54VBVQJWJ41WRP8JMTYFP",
+    "venueId": "v19",
+    "name": "DAILY TOURNAMENT",
+    "date": "2026-12-10",
+    "start": "18:10",
+    "buyin": 3000,
+    "addon": null,
+    "stack": 30000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M7CDFVD4619C3CXRCZCBGESX",
     "venueId": "v19",
     "name": "3000 Deep Stack",
@@ -38261,6 +38277,40 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01M8X54VBV2CYJ4D83YWYGQQT5",
+    "venueId": "v19",
+    "name": "DAILY TOURNAMENT",
+    "date": "2026-12-17",
+    "start": "18:10",
+    "buyin": 3000,
+    "addon": null,
+    "stack": 30000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M8X57A5W14T01TYVF3D2QJE5",
+    "venueId": "v19",
+    "name": "3000 Deep Stack",
+    "date": "2026-12-19",
+    "start": "16:10",
+    "buyin": 3000,
+    "addon": 2000,
+    "stack": 40000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M86C7PFGQK94SF9GFFNHDW3G",
     "venueId": "v19",
     "name": "FST Satellite",
@@ -38273,6 +38323,110 @@ const TOURNAMENTS = [
     "reentry": true,
     "prize": null,
     "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M8X54VBVQVJDVHB68MQVST2H",
+    "venueId": "v19",
+    "name": "DAILY TOURNAMENT",
+    "date": "2026-12-24",
+    "start": "18:10",
+    "buyin": 3000,
+    "addon": null,
+    "stack": 30000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M8X57A6RX4WHSE4H13RFZ5D5",
+    "venueId": "v19",
+    "name": "3000 Deep Stack",
+    "date": "2026-12-26",
+    "start": "16:10",
+    "buyin": 3000,
+    "addon": 2000,
+    "stack": 40000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M8X54VBVXWVEHNR33PSMNBWZ",
+    "venueId": "v19",
+    "name": "DAILY TOURNAMENT",
+    "date": "2026-12-31",
+    "start": "18:10",
+    "buyin": 3000,
+    "addon": null,
+    "stack": 30000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M8X57A6RCA5CHRHDZCFZSEFZ",
+    "venueId": "v19",
+    "name": "3000 Deep Stack",
+    "date": "2027-01-02",
+    "start": "16:10",
+    "buyin": 3000,
+    "addon": 2000,
+    "stack": 40000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M8X57A6RJRXB0ZP6RBNCHDYW",
+    "venueId": "v19",
+    "name": "3000 Deep Stack",
+    "date": "2027-01-09",
+    "start": "16:10",
+    "buyin": 3000,
+    "addon": 2000,
+    "stack": 40000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M8X57A6R3WVP38THJQXKXR9S",
+    "venueId": "v19",
+    "name": "3000 Deep Stack",
+    "date": "2027-01-16",
+    "start": "16:10",
+    "buyin": 3000,
+    "addon": 2000,
+    "stack": 40000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
     "source": "auto",
     "verified": false
   },
