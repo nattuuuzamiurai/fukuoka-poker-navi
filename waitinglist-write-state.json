@@ -698,24 +698,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M8G9Q83AB2JWJYVQMT1WA19T": {
-      "id": "wl-01M8G9Q83AB2JWJYVQMT1WA19T",
-      "venueId": "v3",
-      "name": "⚔ VS m Turbo ⚔",
-      "date": "2026-12-18",
-      "start": "20:30",
-      "buyin": 2500,
-      "addon": 1000,
-      "stack": 40000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M8G9R28K8RHZ57JQNXBZJ15A": {
       "id": "wl-01M8G9R28K8RHZ57JQNXBZJ15A",
       "venueId": "v3",
@@ -1102,6 +1084,24 @@
       "prize": null,
       "tags": [
         "ディープ"
+      ],
+      "source": "auto",
+      "verified": false
+    },
+    "wl-01M906K1F0VDDF0F1EN5PQXR3B": {
+      "id": "wl-01M906K1F0VDDF0F1EN5PQXR3B",
+      "venueId": "v3",
+      "name": "⚔ VS m Turbo ⚔",
+      "date": "2026-12-18",
+      "start": "20:30",
+      "buyin": 2500,
+      "addon": 1000,
+      "stack": 40000,
+      "guarantee": null,
+      "reentry": true,
+      "prize": null,
+      "tags": [
+        "ターボ"
       ],
       "source": "auto",
       "verified": false

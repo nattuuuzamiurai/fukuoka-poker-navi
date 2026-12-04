@@ -36795,7 +36795,7 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
-    "id": "wl-01M8G9Q83AB2JWJYVQMT1WA19T",
+    "id": "wl-01M906K1F0VDDF0F1EN5PQXR3B",
     "venueId": "v3",
     "name": "⚔ VS m Turbo ⚔",
     "date": "2026-12-18",
