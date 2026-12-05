@@ -23864,6 +23864,24 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01M90R65QEH694PS9SHNJNVD98",
+    "venueId": "v27",
+    "name": "DOJO FREEZOUT",
+    "date": "2026-12-05",
+    "start": "14:00",
+    "buyin": 4000,
+    "addon": null,
+    "stack": 50000,
+    "guarantee": null,
+    "reentry": false,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "cx0702",
     "venueId": "v28",
     "name": "チャンピオンシップ -CHAMPIONSHIP-",

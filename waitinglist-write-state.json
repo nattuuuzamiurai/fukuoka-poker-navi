@@ -98,24 +98,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M6396SEJFY24FH07681GJMFG": {
-      "id": "wl-01M6396SEJFY24FH07681GJMFG",
-      "venueId": "v3",
-      "name": "⚔ VS m Turbo ⚔",
-      "date": "2026-12-04",
-      "start": "20:30",
-      "buyin": 2500,
-      "addon": 1000,
-      "stack": 40000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M6T04PCXXBRSTNT72R01BT8F": {
       "id": "wl-01M6T04PCXXBRSTNT72R01BT8F",
       "venueId": "v3",
@@ -594,22 +576,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M8EZEQK6GFFATQCPENCBWNMP": {
-      "id": "wl-01M8EZEQK6GFFATQCPENCBWNMP",
-      "venueId": "v3",
-      "name": "m ORIGIN",
-      "date": "2026-12-04",
-      "start": "18:00",
-      "buyin": 4000,
-      "addon": null,
-      "stack": 40000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M8G9JH17EP3JQQEASTKNW3SB": {
       "id": "wl-01M8G9JH17EP3JQQEASTKNW3SB",
       "venueId": "v3",
@@ -822,22 +788,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M8REBAGT8EPBX3Z33EH7PHGG": {
-      "id": "wl-01M8REBAGT8EPBX3Z33EH7PHGG",
-      "venueId": "v22",
-      "name": "LFES サテライト",
-      "date": "2026-12-04",
-      "start": "19:00",
-      "buyin": 3000,
-      "addon": 3000,
-      "stack": 20000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M8REBQM3JXHAE9126W1XWHZJ": {
       "id": "wl-01M8REBQM3JXHAE9126W1XWHZJ",
       "venueId": "v22",
@@ -860,22 +810,6 @@
       "name": "LFES サテライト",
       "date": "2026-12-06",
       "start": "19:00",
-      "buyin": 3000,
-      "addon": 3000,
-      "stack": 20000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01M8REDCT17XMKF5KZN910A96J": {
-      "id": "wl-01M8REDCT17XMKF5KZN910A96J",
-      "venueId": "v22",
-      "name": "サテライト",
-      "date": "2026-12-04",
-      "start": "00:00",
       "buyin": 3000,
       "addon": 3000,
       "stack": 20000,
@@ -1099,6 +1033,24 @@
       "stack": 40000,
       "guarantee": null,
       "reentry": true,
+      "prize": null,
+      "tags": [
+        "ターボ"
+      ],
+      "source": "auto",
+      "verified": false
+    },
+    "wl-01M90R65QEH694PS9SHNJNVD98": {
+      "id": "wl-01M90R65QEH694PS9SHNJNVD98",
+      "venueId": "v27",
+      "name": "DOJO FREEZOUT",
+      "date": "2026-12-05",
+      "start": "14:00",
+      "buyin": 4000,
+      "addon": null,
+      "stack": 50000,
+      "guarantee": null,
+      "reentry": false,
       "prize": null,
       "tags": [
         "ターボ"
