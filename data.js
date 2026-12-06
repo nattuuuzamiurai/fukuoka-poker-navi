@@ -36373,7 +36373,7 @@ const TOURNAMENTS = [
     "venueId": "v3",
     "name": "m LIVE LEAGUE season1",
     "date": "2026-12-06",
-    "start": "17:10",
+    "start": "17:00",
     "buyin": 4000,
     "addon": null,
     "stack": 40000,
