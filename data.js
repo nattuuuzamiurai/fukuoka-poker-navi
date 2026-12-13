@@ -24320,6 +24320,22 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01M9PMXQGQCCYQE6DJWXK5RVPN",
+    "venueId": "v27",
+    "name": "たくまる👦バースデートナメ🎂",
+    "date": "2026-12-13",
+    "start": "14:00",
+    "buyin": 2000,
+    "addon": 2000,
+    "stack": 20000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M95CBC2VGVC42RE0N609XCAZ",
     "venueId": "v27",
     "name": "DOJO PLO トナメ",
