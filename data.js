@@ -24336,6 +24336,24 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01M9SRQCD3Y33R2S2KGSV35BB3",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2026-12-14",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M95CBC2VGVC42RE0N609XCAZ",
     "venueId": "v27",
     "name": "DOJO PLO トナメ",
@@ -24349,6 +24367,24 @@ const TOURNAMENTS = [
     "prize": null,
     "tags": [
       "PLO"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDM9V686XA6R21FMBME",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2026-12-15",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
     ],
     "source": "auto",
     "verified": false
@@ -24370,6 +24406,24 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01M9SRQCDMVKES97W9XDTCCGHS",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2026-12-16",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M95CKJDB5WQKMXVXSH3AA41E",
     "venueId": "v27",
     "name": "LFES・周年サテライト",
@@ -24382,6 +24436,24 @@ const TOURNAMENTS = [
     "reentry": true,
     "prize": null,
     "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDMH0Z3QPEFVTYRQS3B",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2026-12-17",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
     "source": "auto",
     "verified": false
   },
@@ -24402,6 +24474,24 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01M9SRQCDMG9QVQM05MMQDZFNX",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2026-12-18",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M95CKJDBEX4DE56RHGMCGV89",
     "venueId": "v27",
     "name": "LFES・周年サテライト",
@@ -24414,6 +24504,438 @@ const TOURNAMENTS = [
     "reentry": true,
     "prize": null,
     "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDMZ6GQSRMEYY4ZJB3Q",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2026-12-19",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SJV78PHCTECWAJMPX0NWT5",
+    "venueId": "v27",
+    "name": "LFES店舗DAY1 in DOJO",
+    "date": "2026-12-19",
+    "start": "14:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 30000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDMR9X0XSMNWWZKW8P7",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2026-12-20",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SN91BAB6JH9EM7CJF5AA63",
+    "venueId": "v27",
+    "name": "THE DOJO 1st Anniversary",
+    "date": "2026-12-20",
+    "start": "18:00",
+    "buyin": 20000,
+    "addon": 10000,
+    "stack": 50000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDMVPSXFZBW7GTKV475",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2026-12-21",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SNBHVBNY74FG0YW3WGFFEN",
+    "venueId": "v27",
+    "name": "DOJO PLO トナメ",
+    "date": "2026-12-21",
+    "start": "19:00",
+    "buyin": 3000,
+    "addon": 3000,
+    "stack": 30000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "PLO"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDMA6960JMSXP80KCJH",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2026-12-22",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDM5P2XCPQKT6C21XAR",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2026-12-23",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDMAV2E8DY63Q45QTHW",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2026-12-24",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDM4ESJ0WSBJY08VY63",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2026-12-25",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDMJ571R76S5XDP6FB4",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2026-12-26",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDMK4DKR4FZ6AKQ79F4",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2026-12-27",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDM0EGNJSD7ACDJDHW6",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2026-12-28",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDMYK5F4ZT8E4Q2MFA6",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2026-12-29",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDMCZXT6ZEZ3GST3EZK",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2026-12-30",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDMQ3HC5X872HKAYR4Q",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2027-01-04",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDMDCZTQH0NYJCVSFN8",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2027-01-05",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDM31HVHEWJ87BRNSGP",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2027-01-06",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDM9C9CTTGHGH1CDD1R",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2027-01-07",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDM3N68DGNHFZVJP6YM",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2027-01-08",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDMR3DBAE8Q9D36JCSW",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2027-01-09",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDMEG6X2H3NGQ9MXNYZ",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2027-01-10",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDMKPJA1VKYZMMM5DK6",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2027-01-11",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SRQCDMQYXZ61SKGKCTACEX",
+    "venueId": "v27",
+    "name": "ヘッズアップ〜DOJO破り〜",
+    "date": "2027-01-12",
+    "start": "12:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 15000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
     "source": "auto",
     "verified": false
   },
@@ -37247,6 +37769,22 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01M9DNWCMX3D8ZJT67NVKPSXHW",
+    "venueId": "v3",
+    "name": "m BRAIN",
+    "date": "2026-12-15",
+    "start": "18:00",
+    "buyin": 4000,
+    "addon": 0,
+    "stack": 40000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M9DM8HWFG2N5J0AMXT0CS34D",
     "venueId": "v3",
     "name": "m MAD shuffle Turbo",
@@ -37295,6 +37833,22 @@ const TOURNAMENTS = [
     "tags": [
       "ターボ"
     ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9DP63P8G748EPPQJZKGRXT3",
+    "venueId": "v3",
+    "name": "m ORIGIN",
+    "date": "2026-12-17",
+    "start": "18:00",
+    "buyin": 4000,
+    "addon": null,
+    "stack": 40000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
     "source": "auto",
     "verified": false
   },
@@ -37725,6 +38279,22 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01M9SP0H2ZD7P2QN93YXY0P96R",
+    "venueId": "v3",
+    "name": "⚔️m Progressive Bounty⚔️",
+    "date": "2026-12-28",
+    "start": "18:00",
+    "buyin": 3500,
+    "addon": 1500,
+    "stack": 35000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M9FDQHCD880QQ340E59ETTDZ",
     "venueId": "v3",
     "name": "m MAD shuffle Turbo",
@@ -37743,18 +38313,36 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
-    "id": "wl-01M9FXSSRWCDMC8YH2DQFJ10B0",
+    "id": "wl-01M9SPH11QVCS2KXTT34DHHCXW",
     "venueId": "v3",
-    "name": "【4K飲み放題！】ｍ Booze up ✨NEW✨",
-    "date": "2026-12-30",
-    "start": "18:00",
+    "name": "★VS m ALL STARS★",
+    "date": "2026-12-29",
+    "start": "17:30",
     "buyin": 4000,
-    "addon": 1500,
+    "addon": null,
     "stack": 40000,
     "guarantee": null,
     "reentry": true,
     "prize": null,
     "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01M9SPQRFFMDJXTG2XKM9EDYK7",
+    "venueId": "v3",
+    "name": "⚔ VS m Turbo ⚔",
+    "date": "2026-12-29",
+    "start": "20:30",
+    "buyin": 2500,
+    "addon": 1000,
+    "stack": 40000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
     "source": "auto",
     "verified": false
   },
