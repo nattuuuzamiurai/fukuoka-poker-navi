@@ -37973,7 +37973,7 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
-    "id": "wl-01M9DMTR9H9N2BTW73RSYKDEMR",
+    "id": "wl-01M9WN2JMSW40RYTPHMT5D9ERQ",
     "venueId": "v3",
     "name": "m BRAIN",
     "date": "2026-12-20",
@@ -38145,7 +38145,7 @@ const TOURNAMENTS = [
   {
     "id": "wl-01M9FAZX9QTZG9DG77SZ1EAMW9",
     "venueId": "v3",
-    "name": "m Xmas Bounty",
+    "name": "🎄m Xmas Bounty🎅",
     "date": "2026-12-25",
     "start": "18:00",
     "buyin": 4000,
@@ -38195,7 +38195,7 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
-    "id": "wl-01M9DPB92KDNJZB9JWTTGZ7T42",
+    "id": "wl-01M9WN1TYDFEMX3PGPZ441ZEP4",
     "venueId": "v3",
     "name": "m BRAIN",
     "date": "2026-12-26",
