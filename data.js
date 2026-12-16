@@ -24424,6 +24424,24 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01M9YDNA7D2RW5E4179RGSDFMD",
+    "venueId": "v27",
+    "name": "DOJO FREEZOUT",
+    "date": "2026-12-16",
+    "start": "13:00",
+    "buyin": 5000,
+    "addon": null,
+    "stack": 80000,
+    "guarantee": null,
+    "reentry": false,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M95CKJDB5WQKMXVXSH3AA41E",
     "venueId": "v27",
     "name": "LFES・周年サテライト",
