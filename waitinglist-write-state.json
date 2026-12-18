@@ -126,22 +126,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M8X54VBV2CYJ4D83YWYGQQT5": {
-      "id": "wl-01M8X54VBV2CYJ4D83YWYGQQT5",
-      "venueId": "v19",
-      "name": "DAILY TOURNAMENT",
-      "date": "2026-12-17",
-      "start": "18:10",
-      "buyin": 3000,
-      "addon": null,
-      "stack": 30000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M8X54VBVQVJDVHB68MQVST2H": {
       "id": "wl-01M8X54VBVQVJDVHB68MQVST2H",
       "venueId": "v19",
@@ -282,22 +266,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M95CKJDB0SSNX2SSZAXV7T79": {
-      "id": "wl-01M95CKJDB0SSNX2SSZAXV7T79",
-      "venueId": "v27",
-      "name": "LFES・周年サテライト",
-      "date": "2026-12-17",
-      "start": "19:00",
-      "buyin": 2000,
-      "addon": 2000,
-      "stack": 20000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M95CKJDBEX4DE56RHGMCGV89": {
       "id": "wl-01M95CKJDBEX4DE56RHGMCGV89",
       "venueId": "v27",
@@ -346,24 +314,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M9DMA7DSSH8HX24A7NXNDBS0": {
-      "id": "wl-01M9DMA7DSSH8HX24A7NXNDBS0",
-      "venueId": "v3",
-      "name": "m DICE Poker Turbo",
-      "date": "2026-12-17",
-      "start": "21:00",
-      "buyin": 2500,
-      "addon": 1000,
-      "stack": 25000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M9DMG9CFN2Q115R0NGT7VXM5": {
       "id": "wl-01M9DMG9CFN2Q115R0NGT7VXM5",
       "venueId": "v3",
@@ -386,22 +336,6 @@
       "name": "m VAULT",
       "date": "2026-12-27",
       "start": "17:10",
-      "buyin": 4000,
-      "addon": null,
-      "stack": 40000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01M9DP63P8G748EPPQJZKGRXT3": {
-      "id": "wl-01M9DP63P8G748EPPQJZKGRXT3",
-      "venueId": "v3",
-      "name": "m ORIGIN",
-      "date": "2026-12-17",
-      "start": "18:00",
       "buyin": 4000,
       "addon": null,
       "stack": 40000,
@@ -1137,24 +1071,6 @@
       "venueId": "v27",
       "name": "ヘッズアップ〜DOJO破り〜",
       "date": "2026-12-18",
-      "start": "12:00",
-      "buyin": 5000,
-      "addon": null,
-      "stack": 15000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01M9SRQCDMH0Z3QPEFVTYRQS3B": {
-      "id": "wl-01M9SRQCDMH0Z3QPEFVTYRQS3B",
-      "venueId": "v27",
-      "name": "ヘッズアップ〜DOJO破り〜",
-      "date": "2026-12-17",
       "start": "12:00",
       "buyin": 5000,
       "addon": null,
