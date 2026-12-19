@@ -38397,24 +38397,6 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
-    "id": "wl-01M8G9R292J4FHET9D0DHBS6DH",
-    "venueId": "v3",
-    "name": "m Monster Stack ✨NEW✨",
-    "date": "2027-01-02",
-    "start": "13:10",
-    "buyin": 4000,
-    "addon": null,
-    "stack": 60000,
-    "guarantee": null,
-    "reentry": true,
-    "prize": null,
-    "tags": [
-      "ディープ"
-    ],
-    "source": "auto",
-    "verified": false
-  },
-  {
     "id": "wl-01M9FXSSS3314BET5BPBTMJD5V",
     "venueId": "v3",
     "name": "【4K飲み放題！】ｍ Booze up ✨NEW✨",
