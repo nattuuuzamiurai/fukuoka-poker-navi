@@ -260,22 +260,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M9DPE08VTCGB01YSDV1EAMNG": {
-      "id": "wl-01M9DPE08VTCGB01YSDV1EAMNG",
-      "venueId": "v3",
-      "name": "m WARRIOR",
-      "date": "2026-12-20",
-      "start": "13:10",
-      "buyin": 4500,
-      "addon": null,
-      "stack": 45000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M9FAZX9QTZG9DG77SZ1EAMW9": {
       "id": "wl-01M9FAZX9QTZG9DG77SZ1EAMW9",
       "venueId": "v3",
@@ -408,24 +392,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M9FY539RBAE68CBG8HD8VDXM": {
-      "id": "wl-01M9FY539RBAE68CBG8HD8VDXM",
-      "venueId": "v3",
-      "name": "m Super Hold'em Turbo",
-      "date": "2026-12-20",
-      "start": "21:00",
-      "buyin": 2500,
-      "addon": 1000,
-      "stack": 25000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M9FYTSY67X9B26589TR2GWKJ": {
       "id": "wl-01M9FYTSY67X9B26589TR2GWKJ",
       "venueId": "v3",
@@ -530,38 +496,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M9J64EGY269SSSWY95WVPMYD": {
-      "id": "wl-01M9J64EGY269SSSWY95WVPMYD",
-      "venueId": "v22",
-      "name": "サテライト",
-      "date": "2026-12-20",
-      "start": "00:00",
-      "buyin": 3000,
-      "addon": 3000,
-      "stack": 20000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01M9J6BHNBDBKFBY45JQ57C71Y": {
-      "id": "wl-01M9J6BHNBDBKFBY45JQ57C71Y",
-      "venueId": "v22",
-      "name": "LFES サテライト",
-      "date": "2026-12-20",
-      "start": "19:00",
-      "buyin": 3000,
-      "addon": 3000,
-      "stack": 20000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M9J6CKJPEWB1R802D49NNEXH": {
       "id": "wl-01M9J6CKJPEWB1R802D49NNEXH",
       "venueId": "v22",
@@ -575,24 +509,6 @@
       "reentry": true,
       "prize": null,
       "tags": [],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01M9SN91BAB6JH9EM7CJF5AA63": {
-      "id": "wl-01M9SN91BAB6JH9EM7CJF5AA63",
-      "venueId": "v27",
-      "name": "THE DOJO 1st Anniversary",
-      "date": "2026-12-20",
-      "start": "18:00",
-      "buyin": 20000,
-      "addon": 10000,
-      "stack": 50000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ディープ"
-      ],
       "source": "auto",
       "verified": false
     },
@@ -970,24 +886,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M9SRQCDMR9X0XSMNWWZKW8P7": {
-      "id": "wl-01M9SRQCDMR9X0XSMNWWZKW8P7",
-      "venueId": "v27",
-      "name": "ヘッズアップ〜DOJO破り〜",
-      "date": "2026-12-20",
-      "start": "12:00",
-      "buyin": 5000,
-      "addon": null,
-      "stack": 15000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M9SRQCDMVPSXFZBW7GTKV475": {
       "id": "wl-01M9SRQCDMVPSXFZBW7GTKV475",
       "venueId": "v27",
@@ -1040,22 +938,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M9WN2JMSW40RYTPHMT5D9ERQ": {
-      "id": "wl-01M9WN2JMSW40RYTPHMT5D9ERQ",
-      "venueId": "v3",
-      "name": "m BRAIN",
-      "date": "2026-12-20",
-      "start": "18:00",
-      "buyin": 4000,
-      "addon": 0,
-      "stack": 40000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01MA47T954HBMWAEV0E1Y7RK9K": {
       "id": "wl-01MA47T954HBMWAEV0E1Y7RK9K",
       "venueId": "v22",
@@ -1069,6 +951,78 @@
       "reentry": true,
       "prize": null,
       "tags": [],
+      "source": "auto",
+      "verified": false
+    },
+    "wl-01MA93XRJQ0344RGHVV1A18GSF": {
+      "id": "wl-01MA93XRJQ0344RGHVV1A18GSF",
+      "venueId": "v19",
+      "name": "2000 Turbo",
+      "date": "2027-01-17",
+      "start": "16:10",
+      "buyin": 2000,
+      "addon": 1000,
+      "stack": 30000,
+      "guarantee": null,
+      "reentry": true,
+      "prize": null,
+      "tags": [
+        "ターボ"
+      ],
+      "source": "auto",
+      "verified": false
+    },
+    "wl-01MA93XRJQCMG7WKMG5GVNRVPG": {
+      "id": "wl-01MA93XRJQCMG7WKMG5GVNRVPG",
+      "venueId": "v19",
+      "name": "2000 Turbo",
+      "date": "2026-12-27",
+      "start": "16:10",
+      "buyin": 2000,
+      "addon": 1000,
+      "stack": 30000,
+      "guarantee": null,
+      "reentry": true,
+      "prize": null,
+      "tags": [
+        "ターボ"
+      ],
+      "source": "auto",
+      "verified": false
+    },
+    "wl-01MA93XRJQFHF0KQ54S8CC8J9F": {
+      "id": "wl-01MA93XRJQFHF0KQ54S8CC8J9F",
+      "venueId": "v19",
+      "name": "2000 Turbo",
+      "date": "2027-01-03",
+      "start": "16:10",
+      "buyin": 2000,
+      "addon": 1000,
+      "stack": 30000,
+      "guarantee": null,
+      "reentry": true,
+      "prize": null,
+      "tags": [
+        "ターボ"
+      ],
+      "source": "auto",
+      "verified": false
+    },
+    "wl-01MA93XRJQN6P8MREVRS9KCRC1": {
+      "id": "wl-01MA93XRJQN6P8MREVRS9KCRC1",
+      "venueId": "v19",
+      "name": "2000 Turbo",
+      "date": "2027-01-10",
+      "start": "16:10",
+      "buyin": 2000,
+      "addon": 1000,
+      "stack": 30000,
+      "guarantee": null,
+      "reentry": true,
+      "prize": null,
+      "tags": [
+        "ターボ"
+      ],
       "source": "auto",
       "verified": false
     }

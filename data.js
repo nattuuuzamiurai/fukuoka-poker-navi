@@ -39921,6 +39921,24 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01MA93XRJQCMG7WKMG5GVNRVPG",
+    "venueId": "v19",
+    "name": "2000 Turbo",
+    "date": "2026-12-27",
+    "start": "16:10",
+    "buyin": 2000,
+    "addon": 1000,
+    "stack": 30000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M8X54VBVXWVEHNR33PSMNBWZ",
     "venueId": "v19",
     "name": "DAILY TOURNAMENT",
@@ -39955,6 +39973,24 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01MA93XRJQFHF0KQ54S8CC8J9F",
+    "venueId": "v19",
+    "name": "2000 Turbo",
+    "date": "2027-01-03",
+    "start": "16:10",
+    "buyin": 2000,
+    "addon": 1000,
+    "stack": 30000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M8X57A6RJRXB0ZP6RBNCHDYW",
     "venueId": "v19",
     "name": "3000 Deep Stack",
@@ -39973,6 +40009,24 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01MA93XRJQN6P8MREVRS9KCRC1",
+    "venueId": "v19",
+    "name": "2000 Turbo",
+    "date": "2027-01-10",
+    "start": "16:10",
+    "buyin": 2000,
+    "addon": 1000,
+    "stack": 30000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M8X57A6R3WVP38THJQXKXR9S",
     "venueId": "v19",
     "name": "3000 Deep Stack",
@@ -39986,6 +40040,24 @@ const TOURNAMENTS = [
     "prize": null,
     "tags": [
       "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MA93XRJQ0344RGHVV1A18GSF",
+    "venueId": "v19",
+    "name": "2000 Turbo",
+    "date": "2027-01-17",
+    "start": "16:10",
+    "buyin": 2000,
+    "addon": 1000,
+    "stack": 30000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
     ],
     "source": "auto",
     "verified": false
