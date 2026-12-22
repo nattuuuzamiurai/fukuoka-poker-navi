@@ -39939,6 +39939,22 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01MABX09JPP62RFS0J8QVJYTEA",
+    "venueId": "v19",
+    "name": "KO BOUNTY TOURNAMENT",
+    "date": "2026-12-28",
+    "start": "18:10",
+    "buyin": 3000,
+    "addon": null,
+    "stack": 30000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M8X54VBVXWVEHNR33PSMNBWZ",
     "venueId": "v19",
     "name": "DAILY TOURNAMENT",
@@ -39991,6 +40007,22 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01MABX09JP4XQRDW0RNH0FGC7R",
+    "venueId": "v19",
+    "name": "KO BOUNTY TOURNAMENT",
+    "date": "2027-01-04",
+    "start": "18:10",
+    "buyin": 3000,
+    "addon": null,
+    "stack": 30000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M8X57A6RJRXB0ZP6RBNCHDYW",
     "venueId": "v19",
     "name": "3000 Deep Stack",
@@ -40027,6 +40059,22 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01MABX09JPZGRPJ8KDYPWRTST2",
+    "venueId": "v19",
+    "name": "KO BOUNTY TOURNAMENT",
+    "date": "2027-01-11",
+    "start": "18:10",
+    "buyin": 3000,
+    "addon": null,
+    "stack": 30000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M8X57A6R3WVP38THJQXKXR9S",
     "venueId": "v19",
     "name": "3000 Deep Stack",
@@ -40059,6 +40107,22 @@ const TOURNAMENTS = [
     "tags": [
       "ターボ"
     ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MABX09JP2AYVZTF5WYHY6JNT",
+    "venueId": "v19",
+    "name": "KO BOUNTY TOURNAMENT",
+    "date": "2027-01-18",
+    "start": "18:10",
+    "buyin": 3000,
+    "addon": null,
+    "stack": 30000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
     "source": "auto",
     "verified": false
   },

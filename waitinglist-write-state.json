@@ -462,74 +462,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M9FZFHHZTFAF5990AB47R73J": {
-      "id": "wl-01M9FZFHHZTFAF5990AB47R73J",
-      "venueId": "v3",
-      "name": "ｍ DT Regular",
-      "date": "2026-12-21",
-      "start": "18:00",
-      "buyin": 3000,
-      "addon": null,
-      "stack": 30000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01M9FZJDCRVVF4FXZP7FJBF4QH": {
-      "id": "wl-01M9FZJDCRVVF4FXZP7FJBF4QH",
-      "venueId": "v3",
-      "name": "m DICE Poker Turbo",
-      "date": "2026-12-21",
-      "start": "21:00",
-      "buyin": 2500,
-      "addon": 1000,
-      "stack": 25000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01M9J6CKJPEWB1R802D49NNEXH": {
-      "id": "wl-01M9J6CKJPEWB1R802D49NNEXH",
-      "venueId": "v22",
-      "name": "サテライト",
-      "date": "2026-12-21",
-      "start": "00:00",
-      "buyin": 3000,
-      "addon": 3000,
-      "stack": 20000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01M9SNBHVBNY74FG0YW3WGFFEN": {
-      "id": "wl-01M9SNBHVBNY74FG0YW3WGFFEN",
-      "venueId": "v27",
-      "name": "DOJO PLO トナメ",
-      "date": "2026-12-21",
-      "start": "19:00",
-      "buyin": 3000,
-      "addon": 3000,
-      "stack": 30000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "PLO"
-      ],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M9SP0H2ZD7P2QN93YXY0P96R": {
       "id": "wl-01M9SP0H2ZD7P2QN93YXY0P96R",
       "venueId": "v3",
@@ -886,24 +818,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M9SRQCDMVPSXFZBW7GTKV475": {
-      "id": "wl-01M9SRQCDMVPSXFZBW7GTKV475",
-      "venueId": "v27",
-      "name": "ヘッズアップ〜DOJO破り〜",
-      "date": "2026-12-21",
-      "start": "12:00",
-      "buyin": 5000,
-      "addon": null,
-      "stack": 15000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M9SRQCDMYK5F4ZT8E4Q2MFA6": {
       "id": "wl-01M9SRQCDMYK5F4ZT8E4Q2MFA6",
       "venueId": "v27",
@@ -1023,6 +937,70 @@
       "tags": [
         "ターボ"
       ],
+      "source": "auto",
+      "verified": false
+    },
+    "wl-01MABX09JP2AYVZTF5WYHY6JNT": {
+      "id": "wl-01MABX09JP2AYVZTF5WYHY6JNT",
+      "venueId": "v19",
+      "name": "KO BOUNTY TOURNAMENT",
+      "date": "2027-01-18",
+      "start": "18:10",
+      "buyin": 3000,
+      "addon": null,
+      "stack": 30000,
+      "guarantee": null,
+      "reentry": true,
+      "prize": null,
+      "tags": [],
+      "source": "auto",
+      "verified": false
+    },
+    "wl-01MABX09JP4XQRDW0RNH0FGC7R": {
+      "id": "wl-01MABX09JP4XQRDW0RNH0FGC7R",
+      "venueId": "v19",
+      "name": "KO BOUNTY TOURNAMENT",
+      "date": "2027-01-04",
+      "start": "18:10",
+      "buyin": 3000,
+      "addon": null,
+      "stack": 30000,
+      "guarantee": null,
+      "reentry": true,
+      "prize": null,
+      "tags": [],
+      "source": "auto",
+      "verified": false
+    },
+    "wl-01MABX09JPP62RFS0J8QVJYTEA": {
+      "id": "wl-01MABX09JPP62RFS0J8QVJYTEA",
+      "venueId": "v19",
+      "name": "KO BOUNTY TOURNAMENT",
+      "date": "2026-12-28",
+      "start": "18:10",
+      "buyin": 3000,
+      "addon": null,
+      "stack": 30000,
+      "guarantee": null,
+      "reentry": true,
+      "prize": null,
+      "tags": [],
+      "source": "auto",
+      "verified": false
+    },
+    "wl-01MABX09JPZGRPJ8KDYPWRTST2": {
+      "id": "wl-01MABX09JPZGRPJ8KDYPWRTST2",
+      "venueId": "v19",
+      "name": "KO BOUNTY TOURNAMENT",
+      "date": "2027-01-11",
+      "start": "18:10",
+      "buyin": 3000,
+      "addon": null,
+      "stack": 30000,
+      "guarantee": null,
+      "reentry": true,
+      "prize": null,
+      "tags": [],
       "source": "auto",
       "verified": false
     }
