@@ -18490,6 +18490,22 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01MAEHC4VF2CZBR3PRBR1YVY1Z",
+    "venueId": "v22",
+    "name": "サテライト",
+    "date": "2026-12-23",
+    "start": "00:00",
+    "buyin": 3000,
+    "addon": 3000,
+    "stack": 20000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "s70712",
     "venueId": "v25",
     "name": "GⅡ ブランドGETトーナメント",
@@ -38413,6 +38429,22 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01MAE9GEPKG5MTA6T6BKMQBBEA",
+    "venueId": "v3",
+    "name": "m ORIGIN",
+    "date": "2027-01-08",
+    "start": "18:00",
+    "buyin": 4000,
+    "addon": null,
+    "stack": 40000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M8G9R292H6FKMJQ13NV8B162",
     "venueId": "v3",
     "name": "m Monster Stack ✨NEW✨",
@@ -38447,7 +38479,43 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01MAE9JYGHSWEDN30GXFR9XP1H",
+    "venueId": "v3",
+    "name": "m ULTIMA",
+    "date": "2027-01-15",
+    "start": "17:10",
+    "buyin": 4000,
+    "addon": 1000,
+    "stack": 40000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M8G9R293KEFHD3SKGQYF30NF",
+    "venueId": "v3",
+    "name": "m Monster Stack ✨NEW✨",
+    "date": "2027-01-16",
+    "start": "13:10",
+    "buyin": 4000,
+    "addon": null,
+    "stack": 60000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAE9BP3K7GR9MXGNEM4QFQPZ",
     "venueId": "v3",
     "name": "m Monster Stack ✨NEW✨",
     "date": "2027-01-16",
@@ -38481,6 +38549,42 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01MAE9BP4SFSBFE7JHBCRNY5ZY",
+    "venueId": "v3",
+    "name": "m Monster Stack ✨NEW✨",
+    "date": "2027-01-23",
+    "start": "13:10",
+    "buyin": 4000,
+    "addon": null,
+    "stack": 60000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAE9D5TTVXXAGSMF7AZJXSE3",
+    "venueId": "v3",
+    "name": "m Monster Stack ✨NEW✨",
+    "date": "2027-01-23",
+    "start": "13:10",
+    "buyin": 4000,
+    "addon": null,
+    "stack": 60000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M9FXSSS3PD3KYMV7MAXW3T8V",
     "venueId": "v3",
     "name": "【4K飲み放題！】ｍ Booze up ✨NEW✨",
@@ -38493,6 +38597,94 @@ const TOURNAMENTS = [
     "reentry": true,
     "prize": null,
     "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAE9D5VPECNK0KERXH8Y0R6B",
+    "venueId": "v3",
+    "name": "m Monster Stack ✨NEW✨",
+    "date": "2027-01-30",
+    "start": "13:10",
+    "buyin": 4000,
+    "addon": null,
+    "stack": 60000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAE9F48PY2ST64VYM3VA1XMH",
+    "venueId": "v3",
+    "name": "✨️m 月間戦 DECEMBER ✨️",
+    "date": "2027-01-31",
+    "start": "13:10",
+    "buyin": 4000,
+    "addon": 0,
+    "stack": 30000,
+    "guarantee": null,
+    "reentry": false,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAE9D5VPKKJ9023K9B0V0MZC",
+    "venueId": "v3",
+    "name": "m Monster Stack ✨NEW✨",
+    "date": "2027-02-06",
+    "start": "13:10",
+    "buyin": 4000,
+    "addon": null,
+    "stack": 60000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAE9D5VP0RYF9HW19K03B3NB",
+    "venueId": "v3",
+    "name": "m Monster Stack ✨NEW✨",
+    "date": "2027-02-13",
+    "start": "13:10",
+    "buyin": 4000,
+    "addon": null,
+    "stack": 60000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAE9D5VPY3ZVCWBNEGJW1JM9",
+    "venueId": "v3",
+    "name": "m Monster Stack ✨NEW✨",
+    "date": "2027-02-20",
+    "start": "13:10",
+    "buyin": 4000,
+    "addon": null,
+    "stack": 60000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
     "source": "auto",
     "verified": false
   },
