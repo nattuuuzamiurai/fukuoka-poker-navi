@@ -18506,6 +18506,22 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01MAH41D5HEF6PA37V7BJNGDGP",
+    "venueId": "v22",
+    "name": "サテライト",
+    "date": "2026-12-24",
+    "start": "00:00",
+    "buyin": 3000,
+    "addon": 3000,
+    "stack": 20000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "s70712",
     "venueId": "v25",
     "name": "GⅡ ブランドGETトーナメント",
