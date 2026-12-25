@@ -24842,6 +24842,24 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01MAK687Q3J348NQDH97JM9PE5",
+    "venueId": "v27",
+    "name": "THE DOJO",
+    "date": "2026-12-29",
+    "start": "18:00",
+    "buyin": 10000,
+    "addon": 5000,
+    "stack": 50000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ディープ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M9SRQCDMCZXT6ZEZ3GST3EZK",
     "venueId": "v27",
     "name": "ヘッズアップ〜DOJO破り〜",
@@ -38429,6 +38447,74 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01MAKK0D6H8KCRBMBD1KZB0EC5",
+    "venueId": "v3",
+    "name": "m WAVE ～ Mystery Bounty ～",
+    "date": "2027-01-04",
+    "start": "18:00",
+    "buyin": 4000,
+    "addon": 1000,
+    "stack": 40000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAKMT4Y2XMQKKBPT80TXNBR6",
+    "venueId": "v3",
+    "name": "m Super Hold'em Turbo",
+    "date": "2027-01-04",
+    "start": "21:00",
+    "buyin": 2500,
+    "addon": 1000,
+    "stack": 25000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAKS6FGNPHW201H57GA44VZC",
+    "venueId": "v3",
+    "name": "m STEAL",
+    "date": "2027-01-05",
+    "start": "17:10",
+    "buyin": 4000,
+    "addon": 0,
+    "stack": 40000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAKMTMG5H94XXAC873M7K96D",
+    "venueId": "v3",
+    "name": "m DICE Poker Turbo",
+    "date": "2027-01-05",
+    "start": "21:00",
+    "buyin": 2500,
+    "addon": 1000,
+    "stack": 25000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M9FXSSS3314BET5BPBTMJD5V",
     "venueId": "v3",
     "name": "【4K飲み放題！】ｍ Booze up ✨NEW✨",
@@ -38441,6 +38527,60 @@ const TOURNAMENTS = [
     "reentry": true,
     "prize": null,
     "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAKT8GY7Y1SBZ5Y3Z7YARMTW",
+    "venueId": "v3",
+    "name": "ｍ Hyper Deep Turbo",
+    "date": "2027-01-06",
+    "start": "21:00",
+    "buyin": 2500,
+    "addon": null,
+    "stack": 100000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAKMV4Q81ZPTMY0SJ6H7X95P",
+    "venueId": "v3",
+    "name": "m Bounty Turbo",
+    "date": "2027-01-07",
+    "start": "21:00",
+    "buyin": 2500,
+    "addon": 1000,
+    "stack": 25000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAKT9J4J7BP6AT7XHDPTRYSX",
+    "venueId": "v3",
+    "name": "m Turbo 60000",
+    "date": "2027-01-07",
+    "start": "21:00",
+    "buyin": 2500,
+    "addon": null,
+    "stack": 60000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
     "source": "auto",
     "verified": false
   },
@@ -38461,6 +38601,24 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01MAKMWNB5BZGAVQJCYNKYJ7WC",
+    "venueId": "v3",
+    "name": "ｍ Hyper Deep Turbo",
+    "date": "2027-01-08",
+    "start": "21:00",
+    "buyin": 2500,
+    "addon": null,
+    "stack": 100000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01M8G9R292H6FKMJQ13NV8B162",
     "venueId": "v3",
     "name": "m Monster Stack ✨NEW✨",
@@ -38475,6 +38633,56 @@ const TOURNAMENTS = [
     "tags": [
       "ディープ"
     ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAKMX80RK38E8CWPKG3DGE8H",
+    "venueId": "v3",
+    "name": "m MAD shuffle Turbo",
+    "date": "2027-01-09",
+    "start": "21:00",
+    "buyin": 2000,
+    "addon": 1000,
+    "stack": 25000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [
+      "ターボ"
+    ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAKTAFSPG8F8XWQKDM2B13H1",
+    "venueId": "v3",
+    "name": "✨m FELIX NEW✨",
+    "date": "2027-01-10",
+    "start": "13:10",
+    "buyin": 4500,
+    "addon": null,
+    "stack": 45000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAKK29A9FZ9VVSCW6YTJQ9NG",
+    "venueId": "v3",
+    "name": "⚔️m Progressive Bounty⚔️",
+    "date": "2027-01-11",
+    "start": "18:00",
+    "buyin": 3500,
+    "addon": 1500,
+    "stack": 35000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
     "source": "auto",
     "verified": false
   },
@@ -38531,20 +38739,18 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
-    "id": "wl-01MAE9BP3K7GR9MXGNEM4QFQPZ",
+    "id": "wl-01MAKK31PWTQXMEBGEMD4BNF85",
     "venueId": "v3",
-    "name": "m Monster Stack ✨NEW✨",
-    "date": "2027-01-16",
-    "start": "13:10",
-    "buyin": 4000,
+    "name": "ｍ DT Regular",
+    "date": "2027-01-18",
+    "start": "18:00",
+    "buyin": 3000,
     "addon": null,
-    "stack": 60000,
+    "stack": 30000,
     "guarantee": null,
     "reentry": true,
     "prize": null,
-    "tags": [
-      "ディープ"
-    ],
+    "tags": [],
     "source": "auto",
     "verified": false
   },
@@ -38583,20 +38789,18 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
-    "id": "wl-01MAE9D5TTVXXAGSMF7AZJXSE3",
+    "id": "wl-01MAKK3X47MAZVN7ACJ3MNH25H",
     "venueId": "v3",
-    "name": "m Monster Stack ✨NEW✨",
-    "date": "2027-01-23",
-    "start": "13:10",
-    "buyin": 4000,
-    "addon": null,
-    "stack": 60000,
+    "name": "⚔️m Progressive Bounty⚔️",
+    "date": "2027-01-25",
+    "start": "18:00",
+    "buyin": 3500,
+    "addon": 1500,
+    "stack": 35000,
     "guarantee": null,
     "reentry": true,
     "prize": null,
-    "tags": [
-      "ディープ"
-    ],
+    "tags": [],
     "source": "auto",
     "verified": false
   },
