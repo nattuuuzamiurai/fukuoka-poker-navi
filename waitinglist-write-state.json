@@ -178,22 +178,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M9FAZX9QTZG9DG77SZ1EAMW9": {
-      "id": "wl-01M9FAZX9QTZG9DG77SZ1EAMW9",
-      "venueId": "v3",
-      "name": "🎄m Xmas Bounty🎅",
-      "date": "2026-12-25",
-      "start": "18:00",
-      "buyin": 4000,
-      "addon": 1200,
-      "stack": 40000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M9FDQHCD880QQ340E59ETTDZ": {
       "id": "wl-01M9FDQHCD880QQ340E59ETTDZ",
       "venueId": "v3",
@@ -225,24 +209,6 @@
       "reentry": false,
       "prize": null,
       "tags": [],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01M9FXMJC669A5J91471SRFK62": {
-      "id": "wl-01M9FXMJC669A5J91471SRFK62",
-      "venueId": "v3",
-      "name": "m Super Hold'em Turbo",
-      "date": "2026-12-25",
-      "start": "21:00",
-      "buyin": 2500,
-      "addon": 1000,
-      "stack": 25000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
       "source": "auto",
       "verified": false
     },
@@ -419,24 +385,6 @@
       "venueId": "v27",
       "name": "ヘッズアップ〜DOJO破り〜",
       "date": "2027-01-08",
-      "start": "12:00",
-      "buyin": 5000,
-      "addon": null,
-      "stack": 15000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01M9SRQCDM4ESJ0WSBJY08VY63": {
-      "id": "wl-01M9SRQCDM4ESJ0WSBJY08VY63",
-      "venueId": "v27",
-      "name": "ヘッズアップ〜DOJO破り〜",
-      "date": "2026-12-25",
       "start": "12:00",
       "buyin": 5000,
       "addon": null,
