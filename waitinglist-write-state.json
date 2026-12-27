@@ -5,26 +5,8 @@
     "wl-01M8G9R292H6FKMJQ13NV8B162": {
       "id": "wl-01M8G9R292H6FKMJQ13NV8B162",
       "venueId": "v3",
-      "name": "m Monster Stack ✨NEW✨",
+      "name": "m Monster Stack",
       "date": "2027-01-09",
-      "start": "13:10",
-      "buyin": 4000,
-      "addon": null,
-      "stack": 60000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ディープ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01M8G9R292VT4AJNC86FF2YWDQ": {
-      "id": "wl-01M8G9R292VT4AJNC86FF2YWDQ",
-      "venueId": "v3",
-      "name": "m Monster Stack ✨NEW✨",
-      "date": "2026-12-26",
       "start": "13:10",
       "buyin": 4000,
       "addon": null,
@@ -126,24 +108,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M8X57A6RX4WHSE4H13RFZ5D5": {
-      "id": "wl-01M8X57A6RX4WHSE4H13RFZ5D5",
-      "venueId": "v19",
-      "name": "3000 Deep Stack",
-      "date": "2026-12-26",
-      "start": "16:10",
-      "buyin": 3000,
-      "addon": 2000,
-      "stack": 40000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ディープ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M9DMGK6YYGXFX7HM7KKFXC2B": {
       "id": "wl-01M9DMGK6YYGXFX7HM7KKFXC2B",
       "venueId": "v3",
@@ -157,24 +121,6 @@
       "reentry": true,
       "prize": null,
       "tags": [],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01M9DPAEPPPV46X7A4VYJA0AA9": {
-      "id": "wl-01M9DPAEPPPV46X7A4VYJA0AA9",
-      "venueId": "v3",
-      "name": "m Bounty Turbo",
-      "date": "2026-12-26",
-      "start": "21:00",
-      "buyin": 2500,
-      "addon": 1000,
-      "stack": 25000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
       "source": "auto",
       "verified": false
     },
@@ -215,7 +161,7 @@
     "wl-01M9FXSSS3314BET5BPBTMJD5V": {
       "id": "wl-01M9FXSSS3314BET5BPBTMJD5V",
       "venueId": "v3",
-      "name": "【4K飲み放題！】ｍ Booze up ✨NEW✨",
+      "name": "【4K飲み放題！】ｍ Booze up",
       "date": "2027-01-06",
       "start": "18:00",
       "buyin": 4000,
@@ -470,24 +416,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M9SRQCDMJ571R76S5XDP6FB4": {
-      "id": "wl-01M9SRQCDMJ571R76S5XDP6FB4",
-      "venueId": "v27",
-      "name": "ヘッズアップ〜DOJO破り〜",
-      "date": "2026-12-26",
-      "start": "12:00",
-      "buyin": 5000,
-      "addon": null,
-      "stack": 15000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M9SRQCDMK4DKR4FZ6AKQ79F4": {
       "id": "wl-01M9SRQCDMK4DKR4FZ6AKQ79F4",
       "venueId": "v27",
@@ -593,22 +521,6 @@
       "tags": [
         "ターボ"
       ],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01M9WN1TYDFEMX3PGPZ441ZEP4": {
-      "id": "wl-01M9WN1TYDFEMX3PGPZ441ZEP4",
-      "venueId": "v3",
-      "name": "m BRAIN",
-      "date": "2026-12-26",
-      "start": "18:00",
-      "buyin": 4000,
-      "addon": 0,
-      "stack": 40000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
       "source": "auto",
       "verified": false
     },
@@ -1006,24 +918,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01MAKMV4Q81ZPTMY0SJ6H7X95P": {
-      "id": "wl-01MAKMV4Q81ZPTMY0SJ6H7X95P",
-      "venueId": "v3",
-      "name": "m Bounty Turbo",
-      "date": "2027-01-07",
-      "start": "21:00",
-      "buyin": 2500,
-      "addon": 1000,
-      "stack": 25000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01MAKMWNB5BZGAVQJCYNKYJ7WC": {
       "id": "wl-01MAKMWNB5BZGAVQJCYNKYJ7WC",
       "venueId": "v3",
@@ -1121,6 +1015,54 @@
       "buyin": 4500,
       "addon": null,
       "stack": 45000,
+      "guarantee": null,
+      "reentry": true,
+      "prize": null,
+      "tags": [],
+      "source": "auto",
+      "verified": false
+    },
+    "wl-01MARDM1AFQ8Y94YX7MK68G383": {
+      "id": "wl-01MARDM1AFQ8Y94YX7MK68G383",
+      "venueId": "v3",
+      "name": "m PAIR MATCH",
+      "date": "2027-01-24",
+      "start": "13:10",
+      "buyin": 6000,
+      "addon": null,
+      "stack": 60000,
+      "guarantee": null,
+      "reentry": true,
+      "prize": null,
+      "tags": [],
+      "source": "auto",
+      "verified": false
+    },
+    "wl-01MAREP9F5Y2CJ7G8R6KTYSMAE": {
+      "id": "wl-01MAREP9F5Y2CJ7G8R6KTYSMAE",
+      "venueId": "v3",
+      "name": "m GLORY",
+      "date": "2027-02-09",
+      "start": "18:00",
+      "buyin": 3500,
+      "addon": 2000,
+      "stack": 35000,
+      "guarantee": null,
+      "reentry": true,
+      "prize": null,
+      "tags": [],
+      "source": "auto",
+      "verified": false
+    },
+    "wl-01MAREQ7X7TYQR5QV0H6FK8996": {
+      "id": "wl-01MAREQ7X7TYQR5QV0H6FK8996",
+      "venueId": "v3",
+      "name": "m GLORY",
+      "date": "2027-01-12",
+      "start": "18:00",
+      "buyin": 3500,
+      "addon": 2000,
+      "stack": 35000,
       "guarantee": null,
       "reentry": true,
       "prize": null,

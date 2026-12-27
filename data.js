@@ -38517,7 +38517,7 @@ const TOURNAMENTS = [
   {
     "id": "wl-01M9FXSSS3314BET5BPBTMJD5V",
     "venueId": "v3",
-    "name": "【4K飲み放題！】ｍ Booze up ✨NEW✨",
+    "name": "【4K飲み放題！】ｍ Booze up",
     "date": "2027-01-06",
     "start": "18:00",
     "buyin": 4000,
@@ -38539,24 +38539,6 @@ const TOURNAMENTS = [
     "buyin": 2500,
     "addon": null,
     "stack": 100000,
-    "guarantee": null,
-    "reentry": true,
-    "prize": null,
-    "tags": [
-      "ターボ"
-    ],
-    "source": "auto",
-    "verified": false
-  },
-  {
-    "id": "wl-01MAKMV4Q81ZPTMY0SJ6H7X95P",
-    "venueId": "v3",
-    "name": "m Bounty Turbo",
-    "date": "2027-01-07",
-    "start": "21:00",
-    "buyin": 2500,
-    "addon": 1000,
-    "stack": 25000,
     "guarantee": null,
     "reentry": true,
     "prize": null,
@@ -38621,7 +38603,7 @@ const TOURNAMENTS = [
   {
     "id": "wl-01M8G9R292H6FKMJQ13NV8B162",
     "venueId": "v3",
-    "name": "m Monster Stack ✨NEW✨",
+    "name": "m Monster Stack",
     "date": "2027-01-09",
     "start": "13:10",
     "buyin": 4000,
@@ -38678,6 +38660,22 @@ const TOURNAMENTS = [
     "start": "18:00",
     "buyin": 3500,
     "addon": 1500,
+    "stack": 35000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAREQ7X7TYQR5QV0H6FK8996",
+    "venueId": "v3",
+    "name": "m GLORY",
+    "date": "2027-01-12",
+    "start": "18:00",
+    "buyin": 3500,
+    "addon": 2000,
     "stack": 35000,
     "guarantee": null,
     "reentry": true,
@@ -38789,6 +38787,22 @@ const TOURNAMENTS = [
     "verified": false
   },
   {
+    "id": "wl-01MARDM1AFQ8Y94YX7MK68G383",
+    "venueId": "v3",
+    "name": "m PAIR MATCH",
+    "date": "2027-01-24",
+    "start": "13:10",
+    "buyin": 6000,
+    "addon": null,
+    "stack": 60000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
+    "source": "auto",
+    "verified": false
+  },
+  {
     "id": "wl-01MAKK3X47MAZVN7ACJ3MNH25H",
     "venueId": "v3",
     "name": "⚔️m Progressive Bounty⚔️",
@@ -38869,6 +38883,22 @@ const TOURNAMENTS = [
     "tags": [
       "ディープ"
     ],
+    "source": "auto",
+    "verified": false
+  },
+  {
+    "id": "wl-01MAREP9F5Y2CJ7G8R6KTYSMAE",
+    "venueId": "v3",
+    "name": "m GLORY",
+    "date": "2027-02-09",
+    "start": "18:00",
+    "buyin": 3500,
+    "addon": 2000,
+    "stack": 35000,
+    "guarantee": null,
+    "reentry": true,
+    "prize": null,
+    "tags": [],
     "source": "auto",
     "verified": false
   },
