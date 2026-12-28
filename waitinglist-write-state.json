@@ -108,22 +108,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M9DMGK6YYGXFX7HM7KKFXC2B": {
-      "id": "wl-01M9DMGK6YYGXFX7HM7KKFXC2B",
-      "venueId": "v3",
-      "name": "m VAULT",
-      "date": "2026-12-27",
-      "start": "17:10",
-      "buyin": 4000,
-      "addon": null,
-      "stack": 40000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M9FDQHCD880QQ340E59ETTDZ": {
       "id": "wl-01M9FDQHCD880QQ340E59ETTDZ",
       "venueId": "v3",
@@ -139,22 +123,6 @@
       "tags": [
         "ターボ"
       ],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01M9FSY7KDC97T7ZYG86BWAG0B": {
-      "id": "wl-01M9FSY7KDC97T7ZYG86BWAG0B",
-      "venueId": "v3",
-      "name": "✨️m 月間戦 DECEMBER ✨️",
-      "date": "2026-12-27",
-      "start": "13:10",
-      "buyin": 4000,
-      "addon": 0,
-      "stack": 30000,
-      "guarantee": null,
-      "reentry": false,
-      "prize": null,
-      "tags": [],
       "source": "auto",
       "verified": false
     },
@@ -219,24 +187,6 @@
       "reentry": true,
       "prize": null,
       "tags": [],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01M9FZ592D68SCMVGYWBMSJBPP": {
-      "id": "wl-01M9FZ592D68SCMVGYWBMSJBPP",
-      "venueId": "v3",
-      "name": "m DICE Poker Turbo",
-      "date": "2026-12-27",
-      "start": "21:00",
-      "buyin": 2500,
-      "addon": 1000,
-      "stack": 25000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
       "source": "auto",
       "verified": false
     },
@@ -416,24 +366,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M9SRQCDMK4DKR4FZ6AKQ79F4": {
-      "id": "wl-01M9SRQCDMK4DKR4FZ6AKQ79F4",
-      "venueId": "v27",
-      "name": "ヘッズアップ〜DOJO破り〜",
-      "date": "2026-12-27",
-      "start": "12:00",
-      "buyin": 5000,
-      "addon": null,
-      "stack": 15000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M9SRQCDMKPJA1VKYZMMM5DK6": {
       "id": "wl-01M9SRQCDMKPJA1VKYZMMM5DK6",
       "venueId": "v27",
@@ -529,24 +461,6 @@
       "venueId": "v19",
       "name": "2000 Turbo",
       "date": "2027-01-17",
-      "start": "16:10",
-      "buyin": 2000,
-      "addon": 1000,
-      "stack": 30000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01MA93XRJQCMG7WKMG5GVNRVPG": {
-      "id": "wl-01MA93XRJQCMG7WKMG5GVNRVPG",
-      "venueId": "v19",
-      "name": "2000 Turbo",
-      "date": "2026-12-27",
       "start": "16:10",
       "buyin": 2000,
       "addon": 1000,
