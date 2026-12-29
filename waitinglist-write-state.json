@@ -108,24 +108,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M9FDQHCD880QQ340E59ETTDZ": {
-      "id": "wl-01M9FDQHCD880QQ340E59ETTDZ",
-      "venueId": "v3",
-      "name": "m MAD shuffle Turbo",
-      "date": "2026-12-28",
-      "start": "21:00",
-      "buyin": 2000,
-      "addon": 1000,
-      "stack": 25000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M9FXSSS3314BET5BPBTMJD5V": {
       "id": "wl-01M9FXSSS3314BET5BPBTMJD5V",
       "venueId": "v3",
@@ -190,22 +172,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M9SP0H2ZD7P2QN93YXY0P96R": {
-      "id": "wl-01M9SP0H2ZD7P2QN93YXY0P96R",
-      "venueId": "v3",
-      "name": "⚔️m Progressive Bounty⚔️",
-      "date": "2026-12-28",
-      "start": "18:00",
-      "buyin": 3500,
-      "addon": 1500,
-      "stack": 35000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M9SPH11QVCS2KXTT34DHHCXW": {
       "id": "wl-01M9SPH11QVCS2KXTT34DHHCXW",
       "venueId": "v3",
@@ -231,24 +197,6 @@
       "buyin": 2500,
       "addon": 1000,
       "stack": 40000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01M9SRQCDM0EGNJSD7ACDJDHW6": {
-      "id": "wl-01M9SRQCDM0EGNJSD7ACDJDHW6",
-      "venueId": "v27",
-      "name": "ヘッズアップ〜DOJO破り〜",
-      "date": "2026-12-28",
-      "start": "12:00",
-      "buyin": 5000,
-      "addon": null,
-      "stack": 15000,
       "guarantee": null,
       "reentry": true,
       "prize": null,
@@ -531,22 +479,6 @@
       "venueId": "v19",
       "name": "KO BOUNTY TOURNAMENT",
       "date": "2027-01-04",
-      "start": "18:10",
-      "buyin": 3000,
-      "addon": null,
-      "stack": 30000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
-      "source": "auto",
-      "verified": false
-    },
-    "wl-01MABX09JPP62RFS0J8QVJYTEA": {
-      "id": "wl-01MABX09JPP62RFS0J8QVJYTEA",
-      "venueId": "v19",
-      "name": "KO BOUNTY TOURNAMENT",
-      "date": "2026-12-28",
       "start": "18:10",
       "buyin": 3000,
       "addon": null,
