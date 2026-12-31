@@ -226,24 +226,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M9SRQCDMCZXT6ZEZ3GST3EZK": {
-      "id": "wl-01M9SRQCDMCZXT6ZEZ3GST3EZK",
-      "venueId": "v27",
-      "name": "ヘッズアップ〜DOJO破り〜",
-      "date": "2026-12-30",
-      "start": "12:00",
-      "buyin": 5000,
-      "addon": null,
-      "stack": 15000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [
-        "ターボ"
-      ],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M9SRQCDMDCZTQH0NYJCVSFN8": {
       "id": "wl-01M9SRQCDMDCZTQH0NYJCVSFN8",
       "venueId": "v27",
