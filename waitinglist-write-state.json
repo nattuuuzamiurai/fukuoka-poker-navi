@@ -38,22 +38,6 @@
       "source": "auto",
       "verified": false
     },
-    "wl-01M8X54VBVXWVEHNR33PSMNBWZ": {
-      "id": "wl-01M8X54VBVXWVEHNR33PSMNBWZ",
-      "venueId": "v19",
-      "name": "DAILY TOURNAMENT",
-      "date": "2026-12-31",
-      "start": "18:10",
-      "buyin": 3000,
-      "addon": null,
-      "stack": 30000,
-      "guarantee": null,
-      "reentry": true,
-      "prize": null,
-      "tags": [],
-      "source": "auto",
-      "verified": false
-    },
     "wl-01M8X57A6R3WVP38THJQXKXR9S": {
       "id": "wl-01M8X57A6R3WVP38THJQXKXR9S",
       "venueId": "v19",
